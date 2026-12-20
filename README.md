@@ -1,6 +1,22 @@
-<h1 align="center">
-  👋 <strong>Hello, I am <span style="color:#C9A0DC;">AYESHA ABID</span></strong>
+<div align="center">
+
+<h1>
+  👋 Hello, I'm <strong>AYESHA ABID</strong>
 </h1>
+
+<h3>
+  🎓 Computer Science Undergraduate
+</h3>
+
+<h3>
+  💻 Aspiring Software Developer
+</h3>
+
+<p>
+  ✨ Exploring technologies • Solving problems • Building meaningful projects
+</p>
+
+</div>
 
         Computer Science Undergraduate | Aspiring Software Developer
 
