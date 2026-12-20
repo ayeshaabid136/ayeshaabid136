@@ -2,9 +2,9 @@
   👋 <strong>Hello, I am <span style="color:#C9A0DC;">AYESHA ABID</span></strong>
 </h1>
 
-Computer Science Undergraduate | Aspiring Software Developer
+        Computer Science Undergraduate | Aspiring Software Developer
 
-Exploring technology, solving problems and building meaningful projects.
+      Exploring technology, solving problems and building meaningful projects.
 
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="430" alt="Girl coding on a laptop"/></div>---
 
