@@ -1,4 +1,6 @@
-<div align="center">**HELLO, I AM AYESHA ABID**
+<h1 align="center">
+  👋 <strong>Hello, I am <span style="color:#C9A0DC;">AYESHA ABID</span></strong>
+</h1>
 
 Computer Science Undergraduate | Aspiring Software Developer
 
