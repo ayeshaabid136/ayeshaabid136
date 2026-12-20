@@ -1,7 +1,6 @@
 <div align="center">HELLO, I AM AYESHA ABID
 
 Computer Science Undergraduate | Aspiring Software Developer
-
 Exploring technology, solving problems and building meaningful projects.
 
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="430" alt="Girl coding on a laptop"/></div>---
@@ -9,11 +8,8 @@ Exploring technology, solving problems and building meaningful projects.
 🚀 About Me
 
 🎓 Computer Science Student
-
 💻 Passionate about coding and technology
-
 🧠 Love solving logical and programming problems
-
 🌱 Always learning and improving my skills
 
 ---
@@ -27,25 +23,20 @@ I am currently focusing on Data Structures and Algorithms (DSA) using C++ to imp
 💻 Programming Languages & Skills
 
 ☕ Java
-
 ✔ Learned Object-Oriented Programming (OOP)
 
 ⚡ C++
-
 ✔ Currently learning Data Structures and Algorithms (DSA)
 
-✔ Improving logic and coding efficiency
-
 🐍 Python
-
 ✔ Working with Python programming
+✔ Improving logic and coding efficiency
 
 ---
 
 🌟 My Learning Journey
 
 Programming for me is not just writing code — it is about thinking logically, solving problems, and continuously learning new ideas.
-
 Every day I try to improve my understanding of computer science and explore new concepts.
 
 ---
@@ -53,11 +44,8 @@ Every day I try to improve my understanding of computer science and explore new 
 🔍 Interests
 
 💡 Problem Solving
-
 💻 Programming
-
 📚 Learning New Technologies
-
 🚀 Exploring Computer Science Concepts
 
 ---
