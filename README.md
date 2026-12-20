@@ -1,89 +1,124 @@
-## Hi there 👋
+<div align="center">AYESHA ABID
 
-<!--
-<!-- Profile README for ayeshaabid136 --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=180&section=header&text=Ayesha%20Abid&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=16" width="100%" /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=9B59B6&center=true&vCenter=true&width=550&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+GitHub+profile!;Learning+%7C+Building+%7C+Growing;Turning+ideas+into+code+%F0%9F%92%BB" alt="Typing SVG" /><br/><img src="https://img.shields.io/badge/Computer%20Science-Student-9B59B6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Open%20to-Learning-FFB6C1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Building-Projects-A8DADC?style=for-the-badge" /></div>---
+Computer Science Student | Aspiring Software Developer
 
-🎀 About Me
+""Typing SVG" (https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Passionate+about+Technology;Python+%7C+Java+%7C+C%2B%2B;Learning+DSA+and+Building+Projects;Always+Learning.+Always+Growing.)" (https://git.io/typing-svg)
 
-class Ayesha:
-    def __init__(self):
-        self.name = "Ayesha Abid"
-        self.role = "Computer Science Student"
-        self.education = "BS Computer Science"
-        self.interests = [
-            "Software Development",
-            "Web Development",
-            "Problem Solving",
-            "Creative Technology"
-        ]
-        self.currently_learning = [
-            "Python",
-            "Django",
-            "Database Management",
-            "Data Structures & Algorithms"
-        ]
+""GitHub" (https://img.shields.io/badge/GitHub-ayeshaabid136-161B22?style=flat-square&logo=github)" (https://github.com/ayeshaabid136)
+""Profile Views" (https://komarev.com/ghpvc/?username=ayeshaabid136&style=flat-square&color=58A6FF&label=PROFILE+VIEWS)" (https://github.com/ayeshaabid136)
+""Repositories" (https://img.shields.io/badge/Focus-Software%20Development-238636?style=flat-square)" (https://github.com/ayeshaabid136)
 
-    def say_hello(self):
-        print("Thanks for visiting my GitHub! 💜")
+</div>---
 
+👩‍💻 About Me
 
-me = Ayesha()
-me.say_hello()
+Hello! I'm Ayesha Abid, a Computer Science student passionate about programming, technology and problem-solving.
 
-- 🎓 Studying Computer Science.
-- 💻 Interested in building useful and creative software projects.
-- 🌱 Continuously learning new technologies and improving my coding skills.
-- 🚀 Exploring the world of software development.
-- ✨ Believer in learning by building.
+I enjoy exploring different areas of Computer Science, understanding how software works, and developing practical projects that help me turn theoretical knowledge into real-world experience.
+
+- 🎓 Computer Science undergraduate student.
+- 💻 Interested in software development and programming.
+- 🐍 Working with Python and developing practical applications.
+- ☕ Familiar with Java and Object-Oriented Programming.
+- ⚡ Learning Data Structures and Algorithms using C++.
+- 🌱 Continuously improving my technical and problem-solving skills.
+- 🚀 Interested in exploring new technologies and building meaningful projects.
 
 ---
 
-🛠️ Tech Stack
+🧰 Technical Skills
 
-<div align="center">Languages
+Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,sql&theme=light" />Frameworks & Tools
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp&theme=dark" height="45"/>
+</p>Web Development
 
-<img src="https://skillicons.dev/icons?i=django,bootstrap,git,github,vscode&theme=light" />Currently Exploring
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,django&theme=dark" height="45"/>
+</p>Database & Development Tools
 
-<img src="https://skillicons.dev/icons?i=python,django,postgresql&theme=light" /></div>---
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode&theme=dark" height="45"/>
+</p>Concepts & Knowledge
+
+Skill| Focus
+Java| Object-Oriented Programming
+C++| Programming fundamentals and DSA
+Python| Programming and application development
+Django| Backend web development
+SQL| Database concepts and queries
+Git & GitHub| Version control and project management
+
+---
+
+📖 Currently Learning
+
+Area| Learning Focus
+Data Structures & Algorithms| C++ and problem-solving
+Python| Improving coding skills and practical development
+Database Management| Database design and SQL
+Web Development| Django and backend development
+Software Development| Building practical applications
+
+---
 
 🚀 Featured Projects
 
-<div align="center"><a href="https://github.com/ayeshaabid136/Karachi-Public-Transport-Companion">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ayeshaabid136&repo=Karachi-Public-Transport-Companion&theme=default&border_color=e6d5f7" />
-</a></div>🚌 Karachi Public Transport Companion
+01. Karachi Public Transport Companion
 
-A project focused on helping people explore and access Karachi's public transport information.
+A web-based project focused on helping users explore Karachi's public transport information.
 
-Tech: Python | Django | HTML | CSS | Bootstrap
+Tech Stack: Python · Django · HTML · CSS · Bootstrap
+
+""Repository" (https://img.shields.io/badge/VIEW_REPOSITORY-58A6FF?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ayeshaabid136/Karachi-Public-Transport-Companion)
+
+02. Medical Imaging Equipment Business
+
+A database-driven academic project focused on medical imaging equipment business operations and information management.
+
+Tech Stack: Python · Django · Database Management
+
+""Repository" (https://img.shields.io/badge/VIEW_REPOSITORY-58A6FF?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ayeshaabid136/Medical_Imaging_Equipment_Business)
 
 ---
 
-💡 More projects coming soon!
+📊 GitHub Analytics
 
-I'm continuously working on new ideas and building projects to strengthen my development skills.
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayeshaabid136&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9&ring_color=58A6FF" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshaabid136&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" /></div>---
+
+🔥 Contribution Streak
+
+<div align="center"><img width="65%" src="https://streak-stats.demolab.com?user=ayeshaabid136&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF" /></div>---
+
+📈 Contribution Activity
+
+<div align="center"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ayeshaabid136&bg_color=0D1117&color=58A6FF&line=3FB950&point=D29922&area=true&hide_border=true" /></div>---
+
+🐍 Contribution Graph
+
+<div align="center"><img src="https://raw.githubusercontent.com/ayeshaabid136/ayeshaabid136/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/></div>---
+
+🎯 Beyond Coding
+
+- Exploring new technologies.
+- Improving logical and analytical thinking.
+- Learning through hands-on projects.
+- Understanding software development concepts.
+- Turning creative ideas into working applications.
 
 ---
 
-📊 GitHub Statistics
-
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=ayeshaabid136&show_icons=true&theme=default&title_color=9B59B6&icon_color=9B59B6&border_color=e6d5f7&include_all_commits=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshaabid136&layout=compact&theme=default&title_color=9B59B6&border_color=e6d5f7" /><br/><img src="https://streak-stats.demolab.com?user=ayeshaabid136&theme=default&ring=9B59B6&fire=FF69B4&currStreakLabel=9B59B6&border=e6d5f7" /></div>---
-
-🐍 My Contribution Journey
-
-<div align="center"><img src="https://raw.githubusercontent.com/ayeshaabid136/ayeshaabid136/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" /></div>---
-
-🌸 Let's Connect!
+🤝 Connect With Me
 
 <div align="center"><a href="https://github.com/ayeshaabid136">
-<img src="https://img.shields.io/badge/GitHub-Ayesha%20Abid-9B59B6?style=for-the-badge&logo=github&logoColor=white" />
-</a><br/><br/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a></div>---
 
-<img src="https://komarev.com/ghpvc/?username=ayeshaabid136&label=Profile%20Views&color=9B59B6&style=flat" />💜 Thanks for visiting my profile!
+<div align="center">Thanks for visiting my profile!
 
-Keep learning, keep building, and keep growing.
+Building skills. Writing code. Creating possibilities.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=100&section=footer" width="100%" /></div>
+<sub>Learning never stops. 🚀</sub>
+
+</div>
